@@ -2,7 +2,7 @@
 {
   imports = [
     ./hyprland.nix
-    ./virtualisation.nix
+    # ./virtualisation.nix
   ];
 
   hardware = {
