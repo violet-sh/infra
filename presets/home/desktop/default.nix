@@ -1,6 +1,7 @@
 { pkgs, ... }:
 {
   imports = [
+    ./development.nix
     ./firefox.nix
     ./hyprland
     ./waybar
@@ -69,6 +70,22 @@
       libreoffice-qt
       hunspellDicts.en_US-large
       hyphenDicts.en_US
+
+      # Typesetting
+      texliveSmall
+      tinymist
+      typst
+
+      # Tools
+      packwiz
+      pandoc
+      pastel
+      presenterm
+
+      # GPU CLIs
+      glmark2
+      mesa-demos
+      vulkan-tools
 
       # Misc
       networkmanagerapplet

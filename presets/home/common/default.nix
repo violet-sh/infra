@@ -7,7 +7,6 @@
 {
   imports = [
     ./catppuccin.nix
-    ./development.nix
     ./neovim.nix
     ./shell.nix
   ];
@@ -18,33 +17,20 @@
 
     packages = with pkgs; [
       # Tools
-      bombardier
       chafa
-      diskus
       doggo
       dust
       file
       has
       hexyl
-      hyperfine
       lazyjournal
       nmap
-      packwiz
-      pandoc
-      pastel
       pigz
-      presenterm
       procs
       q
-      tokei
       trippy
       undollar
       websocat
-
-      # GPU CLIs
-      glmark2
-      mesa-demos
-      vulkan-tools
 
       # Fun
       charasay
@@ -60,11 +46,6 @@
 
       # APIs
       cloudflared
-
-      # Typesetting
-      texliveSmall
-      tinymist
-      typst
 
       # Libraries
       grc

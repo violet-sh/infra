@@ -61,6 +61,11 @@
       toolchain: toolchain.default.override { extensions = [ "rust-src" ]; }
     ))
     rust-analyzer
+
+    # Tools
+    bombardier
+    hyperfine
+    tokei
   ];
 
   home.file.".cargo/config.toml".text = ''
