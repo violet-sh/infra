@@ -27,9 +27,9 @@
 
   networking = {
     hostName = "hestia";
-    hostId = "deadbeef"; # will change
+    hostId = "a3109fe5";
     useNetworkd = true;
-    interfaces.enp1s0 = {
+    interfaces.enp4s0 = {
       ipv4.addresses = [
         {
           address = "10.42.0.2";
