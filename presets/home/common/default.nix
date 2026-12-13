@@ -151,6 +151,11 @@
           HostName = "silk.uvm.edu";
           User = "tvorus";
         };
+
+        "zoo" = {
+          HostName = "zoo.uvm.edu";
+          User = "tvorus";
+        };
       };
     };
 

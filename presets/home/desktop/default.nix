@@ -16,12 +16,12 @@
 
       # Apps
       ardour
-      # aseprite
+      aseprite
       bitwarden-desktop
       blender
       blockbench
       coppwr
-      # davinci-resolve
+      davinci-resolve
       drawio
       ente-auth
       ente-desktop
@@ -30,10 +30,12 @@
       godot
       handbrake
       image-roll
+      inkscape
       keepassxc
       kdePackages.filelight
       musescore
       newsflash
+      omnissa-horizon-client
       prismlauncher
       protonmail-desktop
       proton-vpn
@@ -54,14 +56,14 @@
 
       # Jetbrains
       android-studio
-      jetbrains.clion
-      jetbrains.datagrip
-      jetbrains.goland
-      jetbrains.idea
-      jetbrains.pycharm
-      jetbrains.rider
-      jetbrains.rust-rover
-      jetbrains.webstorm
+      # clion
+      datagrip
+      goland
+      intellij-idea
+      pycharm
+      # rider
+      rust-rover
+      webstorm
 
       # LibreOffice
       libreoffice-qt
@@ -149,6 +151,7 @@
       "x-scheme-handler/http" = "firefox.desktop";
       "x-scheme-handler/https" = "firefox.desktop";
       "x-scheme-handler/unknown" = "firefox.desktop";
+      "inode/directory" = "thunar.desktop";
     };
   };
 }

@@ -31,7 +31,6 @@
     beamPackages.elixir
     beamPackages.erlang
     erlang-language-platform
-    glas
     gleam
 
     # JavaScript
