@@ -97,7 +97,7 @@
         "aether"
         "zeus"
         "hera"
-        # "hestia"
+        "hestia"
         "boreas"
         "zephyrus"
         # "athena"
