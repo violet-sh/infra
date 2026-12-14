@@ -21,9 +21,9 @@
     };
   };
 
-  # age.secrets = {
-  #   hestia_wg0_key.file = ../../secrets/hestia_wg0_key.age;
-  # };
+  age.secrets = {
+    hestia_wg0_key.file = ../../secrets/hestia_wg0_key.age;
+  };
 
   networking = {
     hostName = "hestia";
@@ -47,14 +47,14 @@
   modules = {
     zfs.enable = true;
 
-    # wireguard = {
-    #   enable = true;
-    #   ips = [
-    #     "10.8.0.5/16"
-    #     "fd47:4161:82f9::5/64"
-    #   ];
-    #   privateKeyFile = config.age.secrets.hestia_wg0_key.path;
-    # };
+    wireguard = {
+      enable = true;
+      ips = [
+        "10.8.0.5/16"
+        "fd47:4161:82f9::5/64"
+      ];
+      privateKeyFile = config.age.secrets.hestia_wg0_key.path;
+    };
   };
 
   # ======================== DO NOT CHANGE THIS ========================
