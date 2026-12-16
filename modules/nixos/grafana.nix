@@ -39,6 +39,7 @@ in
 
       declarativePlugins = with pkgs.grafanaPlugins; [
         grafana-metricsdrilldown-app
+        prometheus
         victoriametrics-metrics-datasource
       ];
 
