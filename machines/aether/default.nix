@@ -146,6 +146,12 @@
           respond "Violet ~ Aether"
         }
       '';
+
+      services.smp-map = {
+        hostname = "smp-map.violet.sh";
+        address = "10.8.0.3";
+        port = 8080;
+      };
     };
 
     podman = {
