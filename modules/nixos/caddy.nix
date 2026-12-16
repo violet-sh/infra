@@ -156,8 +156,6 @@ in
 
     # Load in age secrets
     age.secrets = {
-      # bunny_tls_api_key.file = ../../secrets/bunny_tls_api_key.age;
-      # cloudflare_tls_api_key.file = ../../secrets/cloudflare_tls_api_key.age;
       caddy_env.file = ../../secrets/caddy_env.age;
     };
   };

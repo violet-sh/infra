@@ -111,16 +111,6 @@ in
     ragenix
     aether
   ];
-  "bunny_tls_api_key.age".publicKeys = [
-    violet
-    ragenix
-    aether
-  ];
-  "cloudflare_tls_api_key.age".publicKeys = [
-    violet
-    ragenix
-    aether
-  ];
   "grafana_secret_key.age".publicKeys = [
     violet
     ragenix
