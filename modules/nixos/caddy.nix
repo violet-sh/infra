@@ -113,7 +113,7 @@ in
           "github.com/caddy-dns/bunny@v1.2.0"
           "github.com/caddy-dns/cloudflare@v0.2.4"
         ];
-        hash = "sha256-7wyhrLUbGX4WhOR/1pd/rfDhPixCIrwgN3MoWhGeQ08=";
+        hash = "sha256-Cn2OvjUvoTHbTozt7blqf2AwXITBJHqZRgbop/9BwJQ=";
       };
       globalConfig = lib.mkIf cfg.metrics ''
         metrics {
