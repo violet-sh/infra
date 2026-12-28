@@ -127,4 +127,9 @@ in
     ragenix
     hestia
   ];
+  "vencloud_env.age".publicKeys = [
+    violet
+    ragenix
+    aether
+  ];
 }

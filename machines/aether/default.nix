@@ -243,21 +243,17 @@
       metrics = true;
     };
 
-    woodpecker-agent = {
+    mycorrhiza = {
       enable = true;
+      hostname = "wiki.violet.sh";
+      port = 2006;
     };
 
-    # mycorrhiza = {
-    #   enable = true;
-    #   hostname = "wiki.violet.sh";
-    #   port = 2006;
-    # };
-
-    # vencloud = {
-    #   enable = true;
-    #   hostname = "vencord.violet.sh";
-    #   port = 2007;
-    # };
+    vencloud = {
+      enable = true;
+      hostname = "vencloud.violet.sh";
+      port = 2007;
+    };
   };
 
   # ======================== DO NOT CHANGE THIS ========================
