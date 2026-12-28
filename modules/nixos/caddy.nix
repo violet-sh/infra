@@ -112,12 +112,21 @@ in
         plugins = [
           "github.com/caddy-dns/bunny@v1.2.0"
           "github.com/caddy-dns/cloudflare@v0.2.4"
+          "github.com/digilolnet/caddy-bunny-ip@v0.0.0-20250118080727-ef607b8e1644"
         ];
-        hash = "sha256-Cn2OvjUvoTHbTozt7blqf2AwXITBJHqZRgbop/9BwJQ=";
+        hash = "sha256-Bk3oSR6yNy+hRwTc0VmXJ9R7BDE53GCunnZz7hiz/EI=";
       };
       globalConfig = lib.mkIf cfg.metrics ''
+        debug
         metrics {
           per_host
+        }
+        servers {
+          trusted_proxies bunny {
+            interval 12h
+            timeout 15s
+          }
+          trusted_proxies_strict
         }
       '';
       virtualHosts =
@@ -135,7 +144,7 @@ in
         in
         services;
       configFile = lib.mkIf (cfg.configFile != null) cfg.configFile;
-      extraConfig = cfg.extraConfig + lib.concatStrings cfg.snippets;
+      extraConfig = lib.concatStrings cfg.snippets + cfg.extraConfig;
       environmentFile = config.age.secrets.caddy_env.path;
       logFormat = lib.mkForce "level INFO";
     };
