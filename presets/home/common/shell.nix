@@ -27,6 +27,9 @@
 
     fish = {
       enable = true;
+      functions = {
+        nhd = "nh os switch --elevation-strategy=empty-password --target-host $argv[-1] $argv[1..-2] $NH_FLAKE#$argv[-1]";
+      };
       plugins = with pkgs.fishPlugins; [
         {
           name = "autopair";
