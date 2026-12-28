@@ -21,7 +21,6 @@ in
         "https://ordns.he.net/dns-query"
         "https://dns10.quad9.net/dns-query"
         "https://cloudflare-dns.com/dns-query"
-        "https://dns.mullvad.net/dns-query"
         "https://freedns.controld.com/p0"
         "https://unfiltered.adguard-dns.com/dns-query"
       ];
