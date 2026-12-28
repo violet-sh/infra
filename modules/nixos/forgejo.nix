@@ -1,4 +1,9 @@
-{ config, lib, ... }:
+{
+  config,
+  lib,
+  pkgs,
+  ...
+}:
 let
   cfg = config.modules.forgejo;
 in
@@ -22,6 +27,7 @@ in
   config = lib.mkIf cfg.enable {
     services.forgejo = {
       enable = true;
+      package = pkgs.forgejo;
       lfs.enable = cfg.lfs;
       settings = {
         DEFAULT = {
