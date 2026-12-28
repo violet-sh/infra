@@ -1,4 +1,4 @@
-{ config, ... }:
+{ config, pkgs, ... }:
 {
   # Module imports
   imports = [
@@ -43,6 +43,13 @@
         "fd47:4161:82f9::5/64"
       ];
       privateKeyFile = config.age.secrets.hestia_wg0_key.path;
+    };
+
+    pelican-wings = {
+      enable = true;
+      hostname = "wings.violet.sh";
+      port = 2000;
+      panelHost = "panel.violet.sh";
     };
   };
 

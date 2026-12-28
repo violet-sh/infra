@@ -47,6 +47,10 @@
           address = "2a0a:8dc0:2000:97::2";
           prefixLength = 126;
         }
+        {
+          address = "2a0a:8dc0:2097::a";
+          prefixLength = 48;
+        }
       ];
     };
 
@@ -58,6 +62,33 @@
       address = "2a0a:8dc0:2000:97::1";
       interface = "ens3";
     };
+
+    firewall = {
+      allowedTCPPorts = [
+        2022
+        2222
+      ];
+      allowedTCPPortRanges = [
+        {
+          from = 25565;
+          to = 25599;
+        }
+      ];
+    };
+
+    # The built-in NAT module is a bit broken rn, this works great
+    nftables.ruleset = ''
+      table ip nat {
+        chain prerouting {
+          type nat hook prerouting priority dstnat; policy accept;
+          tcp dport 25565-25599 dnat to 10.8.0.5
+        }
+        chain postrouting {
+          type nat hook postrouting priority srcnat; policy accept;
+          masquerade
+        }
+      }
+    '';
   };
 
   services = {
@@ -141,17 +172,24 @@
       enable = true;
       metrics = true;
       openFirewall = true;
+
+      services.pelican-wings = {
+        hostname = "wings.violet.sh";
+        address = "10.8.0.5";
+        port = 2000;
+      };
+
+      services.smp-map = {
+        hostname = "smp-map.violet.sh";
+        address = "10.8.0.5";
+        port = 8080;
+      };
+
       extraConfig = ''
         :443 {
           respond "Violet ~ Aether"
         }
       '';
-
-      services.smp-map = {
-        hostname = "smp-map.violet.sh";
-        address = "10.8.0.3";
-        port = 8080;
-      };
     };
 
     podman = {
@@ -189,12 +227,11 @@
       port = 2002;
     };
 
-    # pelican = {
-    #   enable = true;
-    #   hostname = "panel.violet.sh";
-    #   port = 2003;
-    #   wings_addr = "hestia:2000";
-    # };
+    pelican-panel = {
+      enable = true;
+      hostname = "panel.violet.sh";
+      port = 2003;
+    };
 
     woodpecker-server = {
       enable = true;
