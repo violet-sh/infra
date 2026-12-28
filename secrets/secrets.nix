@@ -100,6 +100,7 @@ in
     violet
     ragenix
     aether
+    hestia
   ];
   "woodpecker_metrics_token.age".publicKeys = [
     violet
@@ -115,5 +116,15 @@ in
     violet
     ragenix
     aether
+  ];
+  "pelican_key.age".publicKeys = [
+    violet
+    ragenix
+    aether
+  ];
+  "wings_secret.age".publicKeys = [
+    violet
+    ragenix
+    hestia
   ];
 }
