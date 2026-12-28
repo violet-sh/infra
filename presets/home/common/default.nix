@@ -18,6 +18,7 @@
     packages = with pkgs; [
       # Tools
       chafa
+      dix
       doggo
       dust
       file
