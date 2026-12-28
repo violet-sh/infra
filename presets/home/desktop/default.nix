@@ -162,13 +162,31 @@
     };
   };
 
-  xdg = {
-    mimeApps.defaultApplications = {
+  xdg.mimeApps = {
+    enable = true;
+    defaultApplications = {
+      "inode/directory" = "thunar.desktop";
       "text/html" = "firefox.desktop";
+      "text/*" = "codium.desktop";
+      "application/json" = "codium.desktop";
+      "application/xml" = "codium.desktop";
+      "application/pdf" = "firefox.desktop";
+      "image/png" = "com.github.weclaw1.ImageRoll.desktop";
+      "image/jpeg" = "com.github.weclaw1.ImageRoll.desktop";
+      "image/webp" = "com.github.weclaw1.ImageRoll.desktop";
+      "image/gif" = "com.github.weclaw1.ImageRoll.desktop";
+      "image/bmp" = "com.github.weclaw1.ImageRoll.desktop";
+      "image/svg" = "org.inkscape.Inkscape.desktop";
+      "image/svg+xml" = "org.inkscape.Inkscape.desktop";
+      "image/svg+xml-compressed" = "org.inkscape.Inkscape.desktop";
+      "image/x-aseprite" = "aseprite.desktop";
+      "image/*" = "gimp.desktop";
+      "audio/*" = "vlc.desktop";
+      "video/*" = "vlc.dekstop";
       "x-scheme-handler/http" = "firefox.desktop";
       "x-scheme-handler/https" = "firefox.desktop";
+      "x-scheme-handler/about" = "firefox.desktop";
       "x-scheme-handler/unknown" = "firefox.desktop";
-      "inode/directory" = "thunar.desktop";
     };
   };
 }
