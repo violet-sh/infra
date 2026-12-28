@@ -186,6 +186,35 @@
       };
 
       extraConfig = ''
+        aether.violet.sh {
+          import global
+          import branding
+          import bunny
+          respond "What are you doing here? :P"
+        }
+
+        static.violet.sh {
+          import global
+          import branding
+          import bunny
+          root /var/lib/caddy
+          file_server
+        }
+
+        tibs.gay {
+          import global
+          import branding
+          import bunny
+          redir https://violet.sh{uri}
+        }
+
+        *.tibs.gay {
+          import global
+          import branding
+          import bunny
+          redir https://{http.request.host.labels.2}.violet.sh{uri}
+        }
+
         :443 {
           respond "Violet ~ Aether"
         }
