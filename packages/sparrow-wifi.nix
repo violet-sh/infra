@@ -5,13 +5,13 @@
 }:
 python3Packages.buildPythonApplication {
   pname = "sparrow-wifi";
-  version = "b6018c5";
+  version = "0-unstable-2026-12-28";
   pyproject = true;
 
   src = fetchFromGitHub {
     owner = "ghostop14";
     repo = "sparrow-wifi";
-    rev = "b6018c5";
+    rev = "d3ea46d";
     hash = "sha256-0CWk6YQgbnwF5NWJsZEpHGlZ6DdH/lcGamBxHg2pa+Y=";
   };
 
